@@ -1,3 +1,9 @@
+## [5.0.16](https://github.com/dargmuesli/creal-strapi/compare/5.0.15...5.0.16) (2026-12-07)
+
+### Bug Fixes
+
+* **deps:** override ws to patch pong flood DoS ([#164](https://github.com/dargmuesli/creal-strapi/issues/164)) ([2519fa9](https://github.com/dargmuesli/creal-strapi/commit/2519fa9e9b2a5b3897fdcbaeb26edb41149f2c9b))
+
 ## [5.0.15](https://github.com/dargmuesli/creal-strapi/compare/5.0.14...5.0.15) (2026-12-07)
 
 ### Bug Fixes
