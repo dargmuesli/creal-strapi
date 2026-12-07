@@ -1,3 +1,9 @@
+## [5.0.15](https://github.com/dargmuesli/creal-strapi/compare/5.0.14...5.0.15) (2026-12-07)
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([57526d7](https://github.com/dargmuesli/creal-strapi/commit/57526d76da9f4ca6b54f97d76726e2038ece9f4f))
+
 ## [5.0.14](https://github.com/dargmuesli/creal-strapi/compare/5.0.13...5.0.14) (2026-11-30)
 
 ### Bug Fixes
