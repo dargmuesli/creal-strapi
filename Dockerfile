@@ -74,17 +74,20 @@ RUN pnpm run build \
 ################################################################################
 FROM build AS production
 
+# Remove the package managers and pnpm's store, which the server never runs and whose packages would only add vulnerabilities to the image.
 RUN --mount=type=cache,id=apk-cache,target=/var/cache/apk \
-    apk add --no-cache vips-dev
+    apk add --no-cache vips-dev \
+    && npm rm -g pnpm \
+    && rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx /root/.local/share/pnpm
 
 ARG NODE_ENV=production
 ENV NODE_ENV=${NODE_ENV}
-ENV PATH=/srv/node_modules/.bin:$PATH
+ENV PATH=/srv/app/node_modules/.bin:$PATH
 
 COPY --from=lint /srv/app/package.json /dev/null
 
 USER node
 
 ENTRYPOINT ["/srv/app/docker-entrypoint.sh"]
-CMD ["pnpm", "run", "start"]
+CMD ["strapi", "start"]
 EXPOSE 1337
