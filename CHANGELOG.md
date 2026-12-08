@@ -1,3 +1,9 @@
+## [5.0.17](https://github.com/dargmuesli/creal-strapi/compare/5.0.16...5.0.17) (2026-12-08)
+
+### Bug Fixes
+
+* **docker:** drop the package managers from the production image ([#168](https://github.com/dargmuesli/creal-strapi/issues/168)) ([50aa2ce](https://github.com/dargmuesli/creal-strapi/commit/50aa2cebb388a32d0ee1f7e1209085c8c79fec77))
+
 ## [5.0.16](https://github.com/dargmuesli/creal-strapi/compare/5.0.15...5.0.16) (2026-12-07)
 
 ### Bug Fixes
