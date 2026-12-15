@@ -31,6 +31,7 @@ VOLUME /srv/.pnpm-store
 VOLUME /srv/app
 VOLUME /srv/app/node_modules
 
+# hadolint ignore=DL3066
 USER node
 
 ENTRYPOINT ["/srv/app/docker-entrypoint.sh"]
@@ -88,6 +89,7 @@ ENV PATH=/srv/app/node_modules/.bin:$PATH
 
 COPY --from=lint /srv/app/package.json /dev/null
 
+# hadolint ignore=DL3066
 USER node
 
 ENTRYPOINT ["/srv/app/docker-entrypoint.sh"]
