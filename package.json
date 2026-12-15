@@ -1,8 +1,8 @@
 {
   "author": "Jonas Thelemann <e-mail+dargmuesli/creal-strapi@jonas-thelemann.de>",
   "dependencies": {
-    "@babel/core": "8.1.5",
-    "@babel/runtime": "8.1.5",
+    "@babel/core": "8.1.7",
+    "@babel/runtime": "8.1.7",
     "@codemirror/autocomplete": "6.20.4",
     "@codemirror/language": "6.13.1",
     "@codemirror/lint": "6.9.8",
@@ -25,7 +25,7 @@
   "description": "Headless API CMS for cReal's website.",
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "5.5.7",
     "globals": "17.15.0",
