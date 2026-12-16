@@ -1,3 +1,9 @@
+## [5.0.19](https://github.com/dargmuesli/creal-strapi/compare/5.0.18...5.0.19) (2026-12-16)
+
+### Bug Fixes
+
+* **docker:** resolve dockerfile lint findings ([#169](https://github.com/dargmuesli/creal-strapi/issues/169)) ([9b76c6b](https://github.com/dargmuesli/creal-strapi/commit/9b76c6b4bb8673a29122965aa22355984baf877a))
+
 ## [5.0.18](https://github.com/dargmuesli/creal-strapi/compare/5.0.17...5.0.18) (2026-12-14)
 
 ### Bug Fixes
