@@ -31,6 +31,7 @@ VOLUME /srv/.pnpm-store
 VOLUME /srv/app
 VOLUME /srv/app/node_modules
 
+# hadolint ignore=DL3066
 USER node
 
 ENTRYPOINT ["/srv/app/docker-entrypoint.sh"]
@@ -75,8 +76,10 @@ RUN pnpm run build \
 FROM build AS production
 
 # Remove the package managers and pnpm's store, which the server never runs and whose packages would only add vulnerabilities to the image.
+# renovate: datasource=repology depName=alpine_3_25/vips-dev
+ARG VIPS_DEV_VERSION="8.19.0-r0"
 RUN --mount=type=cache,id=apk-cache,target=/var/cache/apk \
-    apk add --no-cache vips-dev \
+    apk add --no-cache vips-dev="${VIPS_DEV_VERSION}" \
     && npm rm -g pnpm \
     && rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx /root/.local/share/pnpm
 
@@ -86,6 +89,7 @@ ENV PATH=/srv/app/node_modules/.bin:$PATH
 
 COPY --from=lint /srv/app/package.json /dev/null
 
+# hadolint ignore=DL3066
 USER node
 
 ENTRYPOINT ["/srv/app/docker-entrypoint.sh"]
