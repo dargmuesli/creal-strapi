@@ -1,3 +1,9 @@
+## [5.0.20](https://github.com/dargmuesli/creal-strapi/compare/5.0.19...5.0.20) (2026-12-18)
+
+### Bug Fixes
+
+* **docker:** refresh base images ([1a4f678](https://github.com/dargmuesli/creal-strapi/commit/1a4f6786a3e3a440b7e9cb4221809a4da13c310c))
+
 ## [5.0.19](https://github.com/dargmuesli/creal-strapi/compare/5.0.18...5.0.19) (2026-12-16)
 
 ### Bug Fixes
