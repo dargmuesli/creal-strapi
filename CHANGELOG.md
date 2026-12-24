@@ -1,3 +1,9 @@
+## [5.0.21](https://github.com/dargmuesli/creal-strapi/compare/5.0.20...5.0.21) (2026-12-24)
+
+### Bug Fixes
+
+* **deps:** update strapi to 5.68.0 ([#170](https://github.com/dargmuesli/creal-strapi/issues/170)) ([add97c5](https://github.com/dargmuesli/creal-strapi/commit/add97c56cc481b9a6cf5d701610f01289e7dcc23))
+
 ## [5.0.20](https://github.com/dargmuesli/creal-strapi/compare/5.0.19...5.0.20) (2026-12-18)
 
 ### Bug Fixes
