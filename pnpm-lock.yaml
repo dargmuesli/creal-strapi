@@ -182,7 +182,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  nodemailer@10: ^10.0.10
+  nodemailer@10: ^11.0.0
   ws@8: ^8.23.0
   zod@4: ^4.6.6
 
@@ -5732,8 +5732,8 @@ packages:
     resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
     engines: {node: '>=18'}
 
-  nodemailer@10.6.8:
-    resolution: {integrity: sha512-Z4WeCSM29G73P3h4ootS2M78AmFIqj5Th4mPT4oiJCZQr+UARQjS41qrqVGvdnt6roD341TXliqT0tuqD1Gg1A==}
+  nodemailer@11.4.0:
+    resolution: {integrity: sha512-QBKGdTjfrPZQaqVYiq8fORsH4/kDb3gSoYtARkD0RPTP51OXm1eZdWW1lBapbTpHWq5vQrrL7vj60O3fYZzUSw==}
     engines: {node: '>=20.0.0'}
 
   normalize-package-data@2.5.0:
@@ -10324,7 +10324,7 @@ snapshots:
 
   '@strapi/provider-email-sendmail@5.68.0':
     dependencies:
-      nodemailer: 10.6.8
+      nodemailer: 11.4.0
 
   '@strapi/provider-upload-local@5.68.0(ts-toolbelt@9.6.0)':
     dependencies:
@@ -13794,7 +13794,7 @@ snapshots:
 
   node-releases@2.0.70: {}
 
-  nodemailer@10.6.8: {}
+  nodemailer@11.4.0: {}
 
   normalize-package-data@2.5.0:
     dependencies:
