@@ -181,6 +181,10 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  nodemailer@10: ^10.6.3
+  undici@8: ^8.14.1
+
 importers:
 
   .:
@@ -5727,8 +5731,8 @@ packages:
     resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
     engines: {node: '>=18'}
 
-  nodemailer@10.1.4:
-    resolution: {integrity: sha512-EsMnOR2oRv4LGnWvHgcVYkkQ4O2j8KO4WTw6l+PHR4sOXo8SAgIraxtEnGDmotjbhv0hDsu3IuDIFZm8iXwO4A==}
+  nodemailer@10.6.11:
+    resolution: {integrity: sha512-Y5u2wkYQx/PmCG7UdN35eBSbp6SZV4fk59TRmgSWtqDFgoSZyOJI1tbCeCmyTUQGq/tmlS4Wl2an/reKg/g71Q==}
     engines: {node: '>=20.0.0'}
 
   normalize-package-data@2.5.0:
@@ -6979,8 +6983,8 @@ packages:
     resolution: {integrity: sha512-C+UmjyhIX6k9Mtr3VtxoPU6FmxV44MSEX/y/TSJG67OkAAYdrCUyBf9V9WGGejinKm/x3vj9CYCTmF5NV0cq2w==}
     engines: {node: '>=18.17'}
 
-  undici@8.13.0:
-    resolution: {integrity: sha512-mxbeyRlRhHUTWE1zf/FwDOXTKMhE1vMQRz/o2oOir/5fIWsB79TeZrByMkj019EdDuxPg03jprCjFLxLkmxTCQ==}
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
     engines: {node: '>=22.19.0'}
 
   unified@11.0.5:
@@ -9931,7 +9935,7 @@ snapshots:
       resolve.exports: 2.0.2
       semver: 7.8.6
       typescript: 5.9.3
-      undici: 8.13.0
+      undici: 8.14.1
       yup: 0.32.9
       zod: 4.6.7
     transitivePeerDependencies:
@@ -10331,7 +10335,7 @@ snapshots:
 
   '@strapi/provider-email-sendmail@5.68.0':
     dependencies:
-      nodemailer: 10.1.4
+      nodemailer: 10.6.11
 
   '@strapi/provider-upload-local@5.68.0(ts-toolbelt@9.6.0)':
     dependencies:
@@ -13801,7 +13805,7 @@ snapshots:
 
   node-releases@2.0.70: {}
 
-  nodemailer@10.1.4: {}
+  nodemailer@10.6.11: {}
 
   normalize-package-data@2.5.0:
     dependencies:
@@ -15086,7 +15090,7 @@ snapshots:
 
   undici@6.29.2: {}
 
-  undici@8.13.0: {}
+  undici@8.14.1: {}
 
   unified@11.0.5:
     dependencies:
