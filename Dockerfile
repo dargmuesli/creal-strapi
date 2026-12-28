@@ -45,6 +45,7 @@ EXPOSE 1337
 FROM base-image AS prepare
 
 COPY ./pnpm-lock.yaml ./package.json ./pnpm-workspace.yaml ./
+COPY ./patches/ ./patches/
 
 RUN --mount=type=cache,id=pnpm-store,target=/root/.local/share/pnpm/store \
     pnpm fetch

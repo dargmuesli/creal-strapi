@@ -1,0 +1,25 @@
+diff --git a/src/Formidable.js b/src/Formidable.js
+index 0f4ed46e197d95781b22b93010a525ecbf165dbf..f47306ed19459bfac103b4986c5b71446a1524ed 100644
+--- a/src/Formidable.js
++++ b/src/Formidable.js
+@@ -516,12 +516,18 @@ class IncomingForm extends EventEmitter {
+ 
+   _getFileName(headerValue) {
+     // matches either a quoted-string or a token (RFC 2616 section 19.5.1)
++    // The quoted branch takes the whole rest, so it never retries from a later `filename="`, which took quadratic time (CVE-2026-142184).
+     const m = headerValue.match(
+-      /\bfilename=("(.*?)"|([^()<>{}[\]@,;:"?=\s/\t]+))($|;\s)/i,
++      /\bfilename=(?:"(.*)|([^()<>{}[\]@,;:"?=\s/\t]+)(?:$|;\s))/is,
+     );
+     if (!m) return null;
+ 
+-    const match = m[2] || m[3] || '';
++    let match = m[2];
++    if (match === undefined) {
++      const end = m[1].search(/"(?:$|;\s)/);
++      if (end === -1) return null;
++      match = m[1].slice(0, end);
++    }
+     let originalFilename = match.substr(match.lastIndexOf('\\') + 1);
+     originalFilename = originalFilename.replace(/%22/g, '"');
+     originalFilename = originalFilename.replace(/&#([\d]{4});/g, (_, code) =>
