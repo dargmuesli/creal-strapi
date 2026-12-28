@@ -3,3 +3,8 @@ allowBuilds:
   core-js-pure: false
   esbuild: false
   sharp: true
+overrides:
+  # CVE-2026-125755, CVE-2026-137514 and CVE-2026-156110; drop once Strapi ships nodemailer >= 10.6.3
+  nodemailer@10: ^10.6.3
+  # CVE-2026-139849, CVE-2026-133890, CVE-2026-141996 et al.; drop once Strapi ships undici >= 8.14.1
+  undici@8: ^8.14.1
