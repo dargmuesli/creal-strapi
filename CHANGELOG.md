@@ -1,3 +1,10 @@
+## [5.0.22](https://github.com/dargmuesli/creal-strapi/compare/5.0.21...5.0.22) (2026-12-28)
+
+### Bug Fixes
+
+* **config:** sign user tokens with their own secret ([#173](https://github.com/dargmuesli/creal-strapi/issues/173)) ([4a4f1ea](https://github.com/dargmuesli/creal-strapi/commit/4a4f1ea1c825e13c7038f3624bc41f50537f4a06))
+* **deps:** override nodemailer and undici ([#174](https://github.com/dargmuesli/creal-strapi/issues/174)) ([01b5f31](https://github.com/dargmuesli/creal-strapi/commit/01b5f3169a37f5606307abfe659b838e516c1dd1))
+
 ## [5.0.21](https://github.com/dargmuesli/creal-strapi/compare/5.0.20...5.0.21) (2026-12-24)
 
 ### Bug Fixes
