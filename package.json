@@ -1,7 +1,7 @@
 {
   "author": "Jonas Thelemann <e-mail+dargmuesli/creal-strapi@jonas-thelemann.de>",
   "dependencies": {
-    "@babel/core": "8.1.8",
+    "@babel/core": "8.1.9",
     "@babel/runtime": "8.1.8",
     "@codemirror/autocomplete": "6.20.4",
     "@codemirror/language": "6.13.1",
@@ -9,7 +9,7 @@
     "@codemirror/search": "6.7.3",
     "@codemirror/state": "6.7.6",
     "@codemirror/theme-one-dark": "6.1.3",
-    "@codemirror/view": "6.44.3",
+    "@codemirror/view": "6.44.5",
     "@lezer/common": "1.5.7",
     "@strapi/plugin-users-permissions": "5.68.0",
     "@strapi/strapi": "5.68.0",
@@ -28,15 +28,15 @@
     "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "5.5.7",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.76.0"
+    "typescript-eslint": "8.77.0"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.30.1"
+      "version": "12.31.0"
     }
   },
   "engines": {
