@@ -185,6 +185,9 @@ overrides:
   nodemailer@10: ^10.6.3
   undici@8: ^8.14.1
 
+patchedDependencies:
+  formidable@2.1.5: cfc41aa35889809e16481d40d0825b68c3eea3f09bb63c0f244c6a04cda2a455
+
 importers:
 
   .:
@@ -12423,7 +12426,7 @@ snapshots:
       hasown: 2.0.4
       mime-types: 2.1.35
 
-  formidable@2.1.5:
+  formidable@2.1.5(patch_hash=cfc41aa35889809e16481d40d0825b68c3eea3f09bb63c0f244c6a04cda2a455):
     dependencies:
       '@paralleldrive/cuid2': 2.2.2
       dezalgo: 1.0.4
@@ -13079,7 +13082,7 @@ snapshots:
       '@types/formidable': 2.0.6
       '@types/koa': 2.15.4
       co-body: 6.2.0
-      formidable: 2.1.5
+      formidable: 2.1.5(patch_hash=cfc41aa35889809e16481d40d0825b68c3eea3f09bb63c0f244c6a04cda2a455)
       zod: 3.25.76
 
   koa-compose@4.1.0: {}
