@@ -1,3 +1,9 @@
+## [5.0.23](https://github.com/dargmuesli/creal-strapi/compare/5.0.22...5.0.23) (2026-12-28)
+
+### Bug Fixes
+
+* **deps:** patch formidable's quadratic filename parsing ([#175](https://github.com/dargmuesli/creal-strapi/issues/175)) ([47a2b8b](https://github.com/dargmuesli/creal-strapi/commit/47a2b8bab55013098a2f796b1fc34ad18e01febf))
+
 ## [5.0.22](https://github.com/dargmuesli/creal-strapi/compare/5.0.21...5.0.22) (2026-12-28)
 
 ### Bug Fixes
