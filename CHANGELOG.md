@@ -1,3 +1,9 @@
+## [5.2.0](https://github.com/dargmuesli/creal-strapi/compare/5.1.0...5.2.0) (2027-01-02)
+
+### Features
+
+* **content:** add short texts for the website ([#178](https://github.com/dargmuesli/creal-strapi/issues/178)) ([5494011](https://github.com/dargmuesli/creal-strapi/commit/54940119907ff2354de8a818ad7f8299c9271e1c))
+
 ## [5.1.0](https://github.com/dargmuesli/creal-strapi/compare/5.0.23...5.1.0) (2027-01-02)
 
 ### Features
