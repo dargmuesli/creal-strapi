@@ -483,6 +483,12 @@ export interface ApiEventEvent extends Struct.CollectionTypeSchema {
         }
       }>
     gigs: Schema.Attribute.Relation<'oneToMany', 'api::gig.gig'>
+    homeImage: Schema.Attribute.Media<'images'> &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: false
+        }
+      }>
     image: Schema.Attribute.Media<'images'> &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
@@ -495,12 +501,6 @@ export interface ApiEventEvent extends Struct.CollectionTypeSchema {
       Schema.Attribute.SetPluginOptions<{
         i18n: {
           localized: true
-        }
-      }>
-    photo: Schema.Attribute.Media<'images'> &
-      Schema.Attribute.SetPluginOptions<{
-        i18n: {
-          localized: false
         }
       }>
     publishedAt: Schema.Attribute.DateTime
@@ -673,12 +673,6 @@ export interface ApiTestimonialTestimonial extends Struct.CollectionTypeSchema {
     >
     name: Schema.Attribute.String &
       Schema.Attribute.Required &
-      Schema.Attribute.SetPluginOptions<{
-        i18n: {
-          localized: false
-        }
-      }>
-    photo: Schema.Attribute.Media<'images'> &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
           localized: false
