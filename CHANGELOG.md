@@ -1,3 +1,9 @@
+## [5.1.0](https://github.com/dargmuesli/creal-strapi/compare/5.0.23...5.1.0) (2027-01-02)
+
+### Features
+
+* **event:** add a cropped image ([#177](https://github.com/dargmuesli/creal-strapi/issues/177)) ([61559d6](https://github.com/dargmuesli/creal-strapi/commit/61559d6a03c4009548106a5cc9811fb4daad4571))
+
 ## [5.0.23](https://github.com/dargmuesli/creal-strapi/compare/5.0.22...5.0.23) (2026-12-28)
 
 ### Bug Fixes
