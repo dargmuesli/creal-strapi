@@ -483,16 +483,16 @@ export interface ApiEventEvent extends Struct.CollectionTypeSchema {
         }
       }>
     gigs: Schema.Attribute.Relation<'oneToMany', 'api::gig.gig'>
-    homeImage: Schema.Attribute.Media<'images'> &
-      Schema.Attribute.SetPluginOptions<{
-        i18n: {
-          localized: false
-        }
-      }>
     image: Schema.Attribute.Media<'images'> &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
           localized: true
+        }
+      }>
+    imageCropped: Schema.Attribute.Media<'images'> &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: false
         }
       }>
     locale: Schema.Attribute.String
